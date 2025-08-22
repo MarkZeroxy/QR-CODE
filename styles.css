@@ -1,0 +1,36 @@
+body {
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  background-color: hsl(212, 45%, 89%);
+}
+main {
+  background-color: white;
+  width: 500px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: rgba(128, 128, 128, 0.295) 5px 5px 30px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+article {
+  padding: 20px;
+}
+img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: -20px;
+}
+h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: rgb(7, 7, 83);
+}
+p {
+  color: rgba(44, 44, 44, 0.616);
+  font-size: 25px;
+  margin-top: -10px;
+  font-weight: 400;
+}
